@@ -571,7 +571,7 @@ window.PORTFOLIO={
       "en": {
         "name": "Frontline Company",
         "href": "https://fc.restingcats.com/en/",
-        "image": "assets/frontline-en-current.jpg",
+        "image": "assets/frontline-map.jpg",
         "description": "",
         "type": "",
         "action": "Play",
@@ -580,7 +580,7 @@ window.PORTFOLIO={
       "zh": {
         "name": "战线连队",
         "href": "https://fc.restingcats.com/",
-        "image": "assets/frontline-zh-current.jpg",
+        "image": "assets/frontline-map.jpg",
         "description": "",
         "type": "",
         "action": "进入游戏",
@@ -589,9 +589,9 @@ window.PORTFOLIO={
     },
     {
       "id": "box",
-      "section": "toys",
+      "section": "games",
       "href": "https://box.restingcats.com/",
-      "image": "assets/box-og.jpg",
+      "image": "assets/box-game.jpg",
       "en": {
         "name": "Name Surprise",
         "imageAlt": "Name Surprise figures",
@@ -604,7 +604,7 @@ window.PORTFOLIO={
         "imageAlt": "名字盲盒的小公仔",
         "description": "输入名字，拆一只小公仔。",
         "type": "",
-        "action": "去玩"
+        "action": "进入游戏"
       }
     }
   ]
