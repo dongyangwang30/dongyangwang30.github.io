@@ -86,8 +86,17 @@ html[lang=zh-CN] .site-footer>button{font-family:var(--ui)}
 .projects-view .project-card:focus-visible{outline:2px solid var(--accent);outline-offset:8px;border-radius:3px}
 .projects-view .project-card:hover .project-title{color:var(--accent)}
 .projects-view #games-grid{row-gap:36px}
-.projects-view .project-figure{margin:0 0 18px;aspect-ratio:1.6;background:#e9ebec;overflow:hidden}
-.projects-view .project-figure img{display:block;width:100%;height:100%;object-fit:contain;transform:none}
+.projects-view .project-figure{margin:0 0 18px;aspect-ratio:8/5;position:relative;overflow:hidden}
+.projects-view .project-figure img{display:block;width:100%;height:100%;object-fit:cover;transform:none}
+/* Frame the actual screenshot, not the empty browser viewport. Keep full map for Frontline. */
+.projects-view [data-project="apocalypse"] .project-figure,
+.projects-view [data-project="sf-life"] .project-figure{aspect-ratio:5/4}
+.projects-view [data-project="apocalypse"] .project-figure img,
+.projects-view [data-project="sf-life"] .project-figure img,
+.projects-view [data-project="box"] .project-figure img{position:absolute;max-width:none;height:auto;object-fit:initial}
+.projects-view [data-project="apocalypse"] .project-figure img{width:140.515%;left:-20.206%;top:-1.546%}
+.projects-view [data-project="sf-life"] .project-figure img{width:170.375%;left:-35.125%;top:-0.625%}
+.projects-view [data-project="box"] .project-figure img{width:123.75%;left:-11.964%;top:-2%}
 .projects-view #games-grid .project-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:baseline}
 .projects-view #games-grid .project-title{grid-column:1}
 .projects-view #games-grid .project-action{grid-column:2;grid-row:1;margin:0;white-space:nowrap}
