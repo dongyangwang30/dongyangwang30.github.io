@@ -399,13 +399,13 @@ window.PORTFOLIO={
       "icon": "assets/icons/cloud-island.png",
       "en": {
         "name": "Cloud Island",
-        "description": "A quiet island for your days and moods.",
+        "description": "A quiet island for your daily reflections and moods.",
         "type": "",
         "action": "App Store"
       },
       "zh": {
         "name": "云中小岛",
-        "description": "一座安静的小岛，写下日常与心情。",
+        "description": "在安静的小岛上，记下日常与心情。",
         "type": "",
         "action": "App Store"
       }
@@ -417,13 +417,13 @@ window.PORTFOLIO={
       "icon": "assets/icons/overthinking.png",
       "en": {
         "name": "One Tap Overthinking",
-        "description": "Log how long you overthink, and why.",
+        "description": "Track your overthinking and its triggers.",
         "type": "",
         "action": "App Store"
       },
       "zh": {
         "name": "一键内耗",
-        "description": "记下每次内耗的时长与原因。",
+        "description": "记录内耗的时长与原因。",
         "type": "",
         "action": "App Store"
       }
@@ -435,13 +435,13 @@ window.PORTFOLIO={
       "icon": "assets/icons/reviewcards.png",
       "en": {
         "name": "Finance Exam Review Cards",
-        "description": "CFA and FRM flashcards and practice.",
+        "description": "Review CFA and FRM concepts with flashcards and practice questions.",
         "type": "",
         "action": "App Store"
       },
       "zh": {
         "name": "金融证书复习卡",
-        "description": "CFA 与 FRM 的知识卡和练习题。",
+        "description": "用知识卡和练习题复习 CFA 与 FRM。",
         "type": "",
         "action": "App Store"
       }
@@ -453,13 +453,13 @@ window.PORTFOLIO={
       "icon": "assets/icons/yanmo.png",
       "en": {
         "name": "Yanmo",
-        "description": "A quiet studio for long-form writing.",
+        "description": "A quiet writing space for long-form work.",
         "type": "",
         "action": "Web · App coming soon"
       },
       "zh": {
         "name": "研墨",
-        "description": "写长篇的安静写作室。",
+        "description": "为长篇创作而设的安静写作空间。",
         "type": "",
         "action": "网页版 · App 即将上线"
       }
@@ -471,13 +471,13 @@ window.PORTFOLIO={
       "icon": "assets/icons/compass.png",
       "en": {
         "name": "Weekly Compass",
-        "description": "Spend your week on what matters.",
+        "description": "Make time each week for what matters.",
         "type": "",
         "action": "App Store"
       },
       "zh": {
         "name": "每周罗盘",
-        "description": "把每周的时间花在在乎的事上。",
+        "description": "把每周的时间留给真正重要的事。",
         "type": "",
         "action": "App Store"
       }
@@ -489,13 +489,13 @@ window.PORTFOLIO={
       "icon": "assets/icons/breath.png",
       "en": {
         "name": "Take a Breath",
-        "description": "Write a worry, see if it came true.",
+        "description": "Record your worries and revisit what actually happened.",
         "type": "",
         "action": "App Store"
       },
       "zh": {
         "name": "松口气",
-        "description": "写下担心，看它有没有发生。",
+        "description": "记下担忧，回顾它是否成真。",
         "type": "",
         "action": "App Store"
       }
@@ -507,13 +507,13 @@ window.PORTFOLIO={
       "icon": "assets/icons/budget.png",
       "en": {
         "name": "Budget Control",
-        "description": "Calm budgeting, every coin in view.",
+        "description": "Keep your budget simple and every expense in view.",
         "type": "",
         "action": "App Store"
       },
       "zh": {
         "name": "极简预算",
-        "description": "安静记账，看清每一笔钱。",
+        "description": "简单记账，看清每一笔支出。",
         "type": "",
         "action": "App Store"
       }
@@ -526,16 +526,16 @@ window.PORTFOLIO={
       "en": {
         "name": "Apocalypse Sim",
         "imageAlt": "Apocalypse Sim start screen",
-        "description": "",
+        "description": "Choose a disaster, a role and a way to survive. In Chinese.",
         "type": "",
-        "action": "Play · Chinese"
+        "action": "Play"
       },
       "zh": {
         "name": "末世模拟器",
         "imageAlt": "末世模拟器首页",
-        "description": "",
+        "description": "选择灾难、身份与生存方式。",
         "type": "",
-        "action": "进入游戏"
+        "action": "开始游戏"
       }
     },
     {
@@ -546,7 +546,7 @@ window.PORTFOLIO={
         "name": "SF Life",
         "href": "https://sf.restingcats.com/en",
         "image": "assets/sf-life-en-current.jpg",
-        "description": "",
+        "description": "Make life choices across five years in the Bay Area.",
         "type": "",
         "action": "Play",
         "imageAlt": "SF Life start screen"
@@ -555,9 +555,9 @@ window.PORTFOLIO={
         "name": "湾区模拟器",
         "href": "https://sf.restingcats.com/?lang=zh",
         "image": "assets/sf-life-zh-current.jpg",
-        "description": "",
+        "description": "在湾区五年的生活中作出选择。",
         "type": "",
-        "action": "进入游戏",
+        "action": "开始游戏",
         "imageAlt": "SF Life 首页"
       }
     },
@@ -569,7 +569,7 @@ window.PORTFOLIO={
         "name": "Frontline Company",
         "href": "https://fc.restingcats.com/en/",
         "image": "assets/frontline-current.jpg",
-        "description": "",
+        "description": "Command your squad in tactical battles.",
         "type": "",
         "action": "Play",
         "imageAlt": "Frontline Company battlefield"
@@ -578,9 +578,9 @@ window.PORTFOLIO={
         "name": "战线连队",
         "href": "https://fc.restingcats.com/",
         "image": "assets/frontline-current.jpg",
-        "description": "",
+        "description": "指挥小队，展开战术对抗。",
         "type": "",
-        "action": "进入游戏",
+        "action": "开始游戏",
         "imageAlt": "战线连队战场画面"
       }
     },
@@ -592,16 +592,16 @@ window.PORTFOLIO={
       "en": {
         "name": "Name Surprise",
         "imageAlt": "Name Surprise figures",
-        "description": "Type a name, unbox a tiny figure.",
+        "description": "Enter a name to reveal a tiny figure. In Chinese.",
         "type": "",
-        "action": "Play · Chinese"
+        "action": "Play"
       },
       "zh": {
         "name": "名字盲盒",
         "imageAlt": "名字盲盒的小公仔",
-        "description": "输入名字，拆一只小公仔。",
+        "description": "输入名字，拆出专属小公仔。",
         "type": "",
-        "action": "去玩"
+        "action": "开始游戏"
       }
     }
   ]
