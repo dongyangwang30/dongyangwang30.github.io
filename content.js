@@ -455,70 +455,67 @@ window.PORTFOLIO={
         "name": "Yanmo",
         "description": "A quiet studio for long-form writing.",
         "type": "",
-        "action": "Web · Chinese"
+        "action": "Web · App coming soon"
       },
       "zh": {
         "name": "研墨",
         "description": "写长篇的安静写作室。",
         "type": "",
-        "action": "打开网页版"
+        "action": "网页版 · App 即将上线"
       }
     },
     {
       "id": "compass",
       "section": "tools",
-      "href": "https://restingcats.com/#apps",
+      "href": "https://apps.apple.com/us/app/weekly-compass-time-goals/id6832360209",
       "icon": "assets/icons/compass.png",
       "en": {
         "name": "Weekly Compass",
         "description": "Spend your week on what matters.",
         "type": "",
-        "action": "Coming soon",
-        "href": "https://restingcats.com/en/#apps"
+        "action": "App Store"
       },
       "zh": {
         "name": "每周罗盘",
         "description": "把每周的时间花在在乎的事上。",
         "type": "",
-        "action": "即将上线"
+        "action": "App Store"
       }
     },
     {
       "id": "breath",
       "section": "life",
-      "href": "https://restingcats.com/#apps",
+      "href": "https://apps.apple.com/us/app/%E6%9D%BE%E5%8F%A3%E6%B0%94-%E6%8B%85%E5%BF%83%E8%AE%B0%E5%BD%95/id6832116277",
       "icon": "assets/icons/breath.png",
       "en": {
         "name": "Take a Breath",
         "description": "Write a worry, see if it came true.",
         "type": "",
-        "action": "Coming soon",
-        "href": "https://restingcats.com/en/#apps"
+        "action": "App Store"
       },
       "zh": {
         "name": "松口气",
         "description": "写下担心，看它有没有发生。",
         "type": "",
-        "action": "即将上线"
+        "action": "App Store"
       }
     },
     {
       "id": "budget",
       "section": "tools",
-      "href": "https://restingcats.com/#apps",
+      "href": "https://apps.apple.com/us/app/budget-control-calm-budget/id6831288558",
       "icon": "assets/icons/budget.png",
       "en": {
         "name": "Budget Control",
         "description": "Calm budgeting, every coin in view.",
         "type": "",
-        "action": "Coming soon",
-        "href": "https://restingcats.com/en/#apps"
+        "action": "App Store"
       },
       "zh": {
         "name": "极简预算",
         "description": "安静记账，看清每一笔钱。",
         "type": "",
-        "action": "即将上线"
+        "action": "App Store"
       }
     },
     {
