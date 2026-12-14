@@ -525,8 +525,9 @@ window.PORTFOLIO={
       "image": "assets/apocalypse-current.jpg",
       "en": {
         "name": "Apocalypse Sim",
+        "href": "https://apocalypse.restingcats.com/en/",
         "imageAlt": "Apocalypse Sim start screen",
-        "description": "Choose a disaster, a role and a way to survive. In Chinese.",
+        "description": "Choose a disaster, a role and a way to survive.",
         "type": "",
         "action": "Play"
       },
@@ -591,8 +592,9 @@ window.PORTFOLIO={
       "image": "assets/box-game.jpg",
       "en": {
         "name": "Name Surprise",
+        "href": "https://box.restingcats.com/en/",
         "imageAlt": "Name Surprise figures",
-        "description": "Enter a name to reveal a tiny figure. In Chinese.",
+        "description": "Enter a name to reveal a tiny figure.",
         "type": "",
         "action": "Play"
       },
